@@ -1,6 +1,6 @@
 <div align="center">
 
-# Divyansh Shukla
+# Divyansh Shukla 
 
 **Software & AI engineer, early in my career. I build backends and AI systems that behave predictably when something fails.**
 
