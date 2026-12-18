@@ -2,6 +2,7 @@
 
 # Divyansh Shukla
 
+
 **Software & AI engineer, early in my career. I build backends and AI systems that behave predictably when something fails.**
 
 Final-year CSE (AI) · Jaipur · [Portfolio](https://divyansh-shukla-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/divyanshshukla03/) · [Email](mailto:divyanshshukla7597@gmail.com)
